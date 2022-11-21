@@ -5,6 +5,7 @@ Maak een living styleguide voor een opdrachtgever.
 <br>
 <br>
 <strong>Living styleguide:</strong> 
+<br>
 Een living styleguide is essentieel voor het begrijpen en overbrengen van de look and feel van een website. Het geeft een gedeeld begrip van alle teamleden over hoe iets eruit moet zien en hoe markup (HTML) en vormgeving (CSS) moeten worden toegepast. Een living styleguide helpt bij het ontwerpen en bouwen van een website met consistente look and feel in de huisstijl van een opdrachtgever.
 <br>
 
