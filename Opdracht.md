@@ -1,4 +1,11 @@
 <strong>Living Styleguide</strong>
+<br>
+
 Maak een living styleguide voor een opdrachtgever.</li>
 
-<strong>Opdrachtgever Vini Mini</strong>
+<strong>Opdrachtgever</strong>
+<br>
+
+
+
+
