@@ -1,4 +1,4 @@
-We hebben gezamenlijk met de groep een Interface audit uitgevoerd. We begonnen eerst met het maken van screenshots van verschillende componenten van de Vini Mini website, en plaatsten die vervolgens in een gezamenlijk Word document op Teams. Maar al snel waren we het erover eens dat het makkelijker is om samen deze opdracht uit te voeren in Miro. In Miro hebben we de verschillende soorten componenten verdeeld in vierkanten met daarboven de componenten naam. Bekijk hieronder een screenshot van het resultaat in Miro:
+We hebben gezamenlijk met de groep een interface inventory gedaan. We begonnen eerst met het maken van screenshots van verschillende componenten van de Vini Mini website, en plaatsten die vervolgens in een gezamenlijk Word document op Teams. Maar al snel waren we het erover eens dat het makkelijker is om samen deze opdracht uit te voeren in Miro. In Miro hebben we de verschillende soorten componenten verdeeld in vierkanten met daarboven de componenten naam. Bekijk hieronder een screenshot van het resultaat in Miro:
 
 ![image](https://user-images.githubusercontent.com/101579892/202691448-c3afb3c4-bd29-4a11-95a2-6b82786c5c21.png)
 
